@@ -1,5 +1,9 @@
 # Coletaria Express
 
+**Site do projeto:** [coletaria.bacuridigital.com](https://coletaria.bacuridigital.com) · [Catálogo Bacuri Digital](https://github.com/domgaga79/bacuri-sistemas)
+
+> **Escopo deste repositório:** importação inicial parcial do código-fonte. A estrutura SQL foi extraída sem dados de produção; credenciais, dados pessoais e dependências adicionais não acompanham a publicação. A instalação completa ainda precisa ser validada.
+
 Sistema PHP/MySQL para controle de coleta seletiva, com foco em cooperativas, condomínios, empresas, escolas, pontos de entrega voluntária e operações de reciclagem.
 
 ## Módulos incluídos
@@ -22,26 +26,17 @@ Sistema PHP/MySQL para controle de coleta seletiva, com foco em cooperativas, co
 - MySQL 5.7+ ou MariaDB 10+
 - Extensão PDO MySQL habilitada
 
-## Instalação
+## Instalação no ambiente de teste
 
-1. Crie o banco de dados:
-
-```sql
-CREATE DATABASE bacuridi_coletaria CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci;
-```
-
-2. Importe o arquivo `database.sql`.
-
-3. Edite `config/config.php` com os dados do banco.
-
-4. Acesse o sistema pelo navegador.
+1. Prepare um ambiente PHP e MySQL/MariaDB compatível com os requisitos do projeto.
+2. Crie um banco vazio exclusivamente para teste e revise [database/schema.sql](database/schema.sql) antes de importá-lo. O arquivo contém estrutura selecionada; ajustes e dados iniciais podem ser necessários.
+3. Copie `config/config.example.php` para `config/config.php` e configure as credenciais localmente. Não comite o arquivo de configuração real.
+4. Configure a raiz pública conforme a estrutura da aplicação e valide autenticação, permissões e os módulos antes de qualquer implantação.
+5. Crie os usuários iniciais por um procedimento administrativo seguro; não reutilize credenciais de demonstração.
 
 ## Acesso inicial
 
-- E-mail: `admin@coletaria.local`
-- Senha: `admin123`
-
-Troque a senha após o primeiro acesso.
+A importação não inclui contas pré-configuradas nem dados iniciais de produção. Crie usuários autorizados no ambiente de teste e defina senhas próprias.
 
 ## Estrutura sugerida de domínio
 
