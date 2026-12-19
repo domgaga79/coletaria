@@ -79,14 +79,22 @@ O workflow de autenticação permite gerar novas capturas pela opção **Run wor
 
 ## Telas do sistema
 
-Capturas reais do sistema em homologação, com banco descartável e sem dados de clientes. A tela de acesso abaixo mostra o modo normal (sem preenchimento automático).
+Capturas reais geradas em homologação isolada, com registros inteiramente fictícios. O login de demonstração é preenchido automaticamente somente quando o modo de teste está habilitado.
 
 ### Painel principal
 
-![Painel — coletaria](docs/screenshots/dashboard.jpg)
+![Painel principal — coletaria](docs/screenshots/dashboard.jpg)
 
-### Tela de login
+### Geradores de resíduos
 
-![Login — coletaria](docs/screenshots/login.jpg)
+![Geradores de resíduos — coletaria](docs/screenshots/geradores.jpg)
 
-[Execução que gerou as imagens](https://github.com/domgaga79/coletaria/actions/runs/50482361516).
+### Materiais recicláveis
+
+![Materiais recicláveis — coletaria](docs/screenshots/materiais.jpg)
+
+### Acesso de demonstração
+
+![Acesso de demonstração — coletaria](docs/screenshots/login.jpg)
+
+[Execução que gerou as capturas](https://github.com/domgaga79/coletaria/actions/runs/50483246545).
