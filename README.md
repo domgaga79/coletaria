@@ -93,8 +93,18 @@ Capturas reais geradas em homologação isolada, com registros inteiramente fict
 
 ![Materiais recicláveis — coletaria](docs/screenshots/materiais.jpg)
 
+### Agendamentos de coleta
+
+![Agendamentos de coleta — coletaria](docs/screenshots/agendamentos.jpg)
+
+### Coletas e pesagens
+
+![Coletas e pesagens — coletaria](docs/screenshots/coletas.jpg)
+
 ### Acesso de demonstração
 
 ![Acesso de demonstração — coletaria](docs/screenshots/login.jpg)
 
 [Execução que gerou as capturas](https://github.com/domgaga79/coletaria/actions/runs/50483246545).
+
+[Execução das telas operacionais](https://github.com/domgaga79/coletaria/actions/runs/50483933828).
