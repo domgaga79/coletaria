@@ -46,7 +46,7 @@ $cfg = configuracao();
     <p><?= h($cfg['subtitulo'] ?? 'Controle inteligente de coleta seletiva') ?></p>
     <?php if ($erro): ?><div class="alert alert-danger"><?= h($erro) ?></div><?php endif; ?>
     <label>E-mail
-      <input type="email" name="email" required value="<?= h($_POST['email'] ?? 'admin@coletaria.local') ?>">
+      <input type="email" name="email" required value="<?= h($_POST['email'] ?? '') ?>">
     </label>
     <br>
     <label>Senha
@@ -54,7 +54,6 @@ $cfg = configuracao();
     </label>
     <br>
     <button class="btn" type="submit" style="width:100%">Entrar</button>
-    <div class="footer-note">Acesso inicial: admin@coletaria.local / admin123</div>
   </form>
 </body>
 </html>
