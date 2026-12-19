@@ -1,4 +1,8 @@
 <?php
+// Credenciais publicas de exemplo: somente no ambiente de demonstracao.
+$bacuriDemo = getenv('BACURI_DEMO') === '1';
+$demoEmail = $bacuriDemo ? 'admin@coletaria.local' : '';
+$demoPass = $bacuriDemo ? 'admin123' : '';
 require_once __DIR__ . '/includes/auth.php';
 
 if (current_user()) {
@@ -46,14 +50,21 @@ $cfg = configuracao();
     <p><?= h($cfg['subtitulo'] ?? 'Controle inteligente de coleta seletiva') ?></p>
     <?php if ($erro): ?><div class="alert alert-danger"><?= h($erro) ?></div><?php endif; ?>
     <label>E-mail
-      <input type="email" name="email" required value="<?= h($_POST['email'] ?? '') ?>">
+      <input type="email" name="email" required value="<?= h($_POST['email'] ?? $demoEmail) ?>">
     </label>
     <br>
     <label>Senha
-      <input type="password" name="senha" required value="">
+      <input type="password" name="senha" required value="<?= htmlspecialchars($demoPass, ENT_QUOTES, 'UTF-8') ?>">
     </label>
     <br>
     <button class="btn" type="submit" style="width:100%">Entrar</button>
-  </form>
+          <?php if ($bacuriDemo): ?>
+            <div style="margin-top:16px;font-size:.85rem;line-height:1.5" role="note">
+                <strong>Acesso de demonstração</strong><br>
+                E-mail: <code><?= htmlspecialchars($demoEmail, ENT_QUOTES, 'UTF-8') ?></code><br>
+                Senha: <code><?= htmlspecialchars($demoPass, ENT_QUOTES, 'UTF-8') ?></code>
+            </div>
+        <?php endif; ?>
+    </form>
 </body>
 </html>
