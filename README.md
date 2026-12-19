@@ -1,5 +1,7 @@
 # Coletaria Express
 
+[![PHP 8.4 — sintaxe](https://github.com/domgaga79/coletaria/actions/workflows/php-lint.yml/badge.svg)](https://github.com/domgaga79/coletaria/actions/workflows/php-lint.yml)
+
 **Site do projeto:** [coletaria.bacuridigital.com](https://coletaria.bacuridigital.com) · [Catálogo Bacuri Digital](https://github.com/domgaga79/bacuri-sistemas)
 
 > **Escopo deste repositório:** importação inicial parcial do código-fonte. A estrutura SQL foi extraída sem dados de produção; credenciais, dados pessoais e dependências adicionais não acompanham a publicação. A instalação completa ainda precisa ser validada.
@@ -58,3 +60,7 @@ Esta é uma primeira versão funcional, pronta para evoluir para recursos como Q
 
 - `includes/auth.php` ajustado para compatibilidade com PHP 7.4.
 - Removidos `match (...)` e retorno `never`, que exigem versões mais novas do PHP.
+
+## Validação automatizada
+
+O GitHub Actions verifica a sintaxe dos arquivos PHP versionados com PHP 8.4. Essa checagem não executa a aplicação, não acessa banco de dados e não realiza deploy. A instalação e os fluxos de negócio precisam de homologação separada.
